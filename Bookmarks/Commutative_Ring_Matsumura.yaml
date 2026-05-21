@@ -1,0 +1,200 @@
+offset: 14
+contents:
+  - title: "Commutative ring theory"
+    page_number: -11
+    children: 
+      - title: "Frontmatter"
+        page_number: -13
+        children: []
+
+      - title: "Contents"
+        page_number: -9
+        children: []
+
+      - title: "Preface"
+        page_number: -7
+        children: []
+
+      - title: "Introduction"
+        page_number: -5
+        children: []
+
+      - title: "Conventions and terminology"
+        page_number: -1
+        children: []
+
+  - title: "1 Commutative rings and modules"
+    page_number: 1
+    children:
+      - title: "1 Ideals"
+        page_number: 1
+        children: []
+      - title: "2 Modules"
+        page_number: 6
+        children: []
+      - title: "3 Chain conditions"
+        page_number: 14
+        children: []
+
+  - title: "2 Prime ideals"
+    page_number: 20
+    children:
+      - title: "4 Localisation and Spec of a ring"
+        page_number: 20
+        children: []
+      - title: "5 The Hilbert Nullstellensatz and first steps in dimension theory"
+        page_number: 30
+        children: []
+      - title: "6 Associated primes and primary decomposition"
+        page_number: 37
+        children: []
+      - title: "Appendix to §6. Secondary representations of a module"
+        page_number: 42
+        children: []
+
+  - title: "3 Properties of extension rings"
+    page_number: 45
+    children:
+      - title: "7 Flatness"
+        page_number: 45
+        children: []
+      - title: "Appendix to §7. Pure submodules"
+        page_number: 53
+        children: []
+      - title: "8 Completion and the Artin-Rees lemma"
+        page_number: 55
+        children: []
+      - title: "9 Integral extensions"
+        page_number: 64
+        children: []
+
+  - title: "4 Valuation rings"
+    page_number: 71
+    children:
+      - title: "10 General valuations"
+        page_number: 71
+        children: []
+      - title: "11 DVRs and Dedekind rings"
+        page_number: 78
+        children: []
+      - title: "12 Krull rings"
+        page_number: 86
+        children: []
+
+  - title: "5 Dimension theory"
+    page_number: 92
+    children:
+      - title: "13 Graded rings, the Hilbert function and the Samuel function"
+        page_number: 92
+        children: []
+      - title: "Appendix to §13. Determinantal ideals"
+        page_number: 103
+        children: []
+      - title: "14 Systems of parameters and multiplicity"
+        page_number: 104
+        children: []
+      - title: "15 The dimension of extension rings"
+        page_number: 116
+        children: []
+
+  - title: "6 Regular sequences"
+    page_number: 123
+    children:
+      - title: "16 Regular sequences and the Koszul complex"
+        page_number: 123
+        children: []
+      - title: "17 Cohen-Macaulay rings"
+        page_number: 133
+        children: []
+      - title: "18 Gorenstein rings"
+        page_number: 139
+        children: []
+
+  - title: "7 Regular rings"
+    page_number: 153
+    children:
+      - title: "19 Regular rings"
+        page_number: 153
+        children: []
+      - title: "20 UFDs"
+        page_number: 161
+        children: []
+      - title: "21 Complete intersection rings"
+        page_number: 169
+        children: []
+
+  - title: "8 Flatness revisited"
+    page_number: 173
+    children:
+      - title: "22 The local flatness criterion"
+        page_number: 173
+        children: []
+      - title: "23 Flatness and fibres"
+        page_number: 178
+        children: []
+      - title: "24 Generic freeness and open loci results"
+        page_number: 185
+        children: []
+
+  - title: "9 Derivations"
+    page_number: 190
+    children:
+      - title: "25 Derivations and differentials"
+        page_number: 190
+        children: []
+      - title: "26 Separability"
+        page_number: 198
+        children: []
+      - title: "27 Higher derivations"
+        page_number: 207
+        children: []
+
+  - title: "10 I-smoothness"
+    page_number: 213
+    children:
+      - title: "28 /-smoothness"
+        page_number: 213
+        children: []
+      - title: "29 The structure theorems for complete local rings"
+        page_number: 223
+        children: []
+      - title: "30 Connections with derivations"
+        page_number: 230
+        children: []
+
+  - title: "11 Applications of complete local rings"
+    page_number: 246
+    children:
+      - title: "31 Chains of prime ideals"
+        page_number: 246
+        children: []
+      - title: "32 The formal fibre"
+        page_number: 255
+        children: []
+      - title: "33 Some other applications"
+        page_number: 261
+        children: []
+
+  - title: "Appendix A. Tensor products, direct and inverse limits"
+    page_number: 266
+    children: []
+
+  - title: "Appendix B. Some homological algebra"
+    page_number: 274
+    children: []
+
+  - title: "Appendix C. The exterior algebra"
+    page_number: 283
+    children: []
+
+  - title: "Solutions and hints for exercises"
+    page_number: 287
+    children: []
+
+  - title: "References"
+    page_number: 298
+    children: []
+
+  - title: "Index"
+    page_number: 317
+    children: []

@@ -1,0 +1,417 @@
+offset: 11
+contents:
+  - title: "A Term of Commutative Algebra"
+    page_number: -10
+    children: []
+  - title: "Contents"
+    page_number: -7
+    children: []
+  - title: "Preface"
+    page_number: -4
+    children: []
+
+  - title: "Part I Subject Matter"
+    page_number: 1
+    children:
+      - title: "1. Rings and Ideals"
+        page_number: 2
+        children:
+          - title: "A. Text"
+            page_number: 2
+            children: []
+          - title: "B. Exercises"
+            page_number: 7
+            children: []
+      - title: "2. Prime Ideals"
+        page_number: 11
+        children:
+          - title: "A. Text"
+            page_number: 11
+            children: []
+          - title: "B. Exercises"
+            page_number: 15
+            children: []
+      - title: "3. Radicals"
+        page_number: 18
+        children:
+          - title: "A. Text"
+            page_number: 18
+            children: []
+          - title: "B. Exercises"
+            page_number: 22
+            children: []
+      - title: "4. Modules"
+        page_number: 24
+        children:
+          - title: "A. Text"
+            page_number: 24
+            children: []
+          - title: "B. Exercises"
+            page_number: 30
+            children: []
+      - title: "5. Exact Sequences"
+        page_number: 33
+        children:
+          - title: "A. Text"
+            page_number: 33
+            children: []
+          - title: "B. Exercises"
+            page_number: 38
+            children: []
+          - title: "C. Appendix: Fitting Ideals"
+            page_number: 39
+            children: []
+          - title: "D. Appendix: Exercises"
+            page_number: 43
+            children: []
+      - title: "6. Direct Limits"
+        page_number: 45
+        children:
+          - title: "A. Text"
+            page_number: 45
+            children: []
+          - title: "B. Exercises"
+            page_number: 50
+            children: []
+      - title: "7. Filtered Direct Limits"
+        page_number: 52
+        children:
+          - title: "A. Text"
+            page_number: 52
+            children: []
+          - title: "B. Exercises"
+            page_number: 57
+            children: []
+      - title: "8. Tensor Products"
+        page_number: 59
+        children:
+          - title: "A. Text"
+            page_number: 59
+            children: []
+          - title: "B. Exercises"
+            page_number: 65
+            children: []
+      - title: "9. Flatness"
+        page_number: 66
+        children:
+          - title: "A. Text"
+            page_number: 66
+            children: []
+          - title: "B. Exercises"
+            page_number: 70
+            children: []
+      - title: "10. Cayley–Hamilton Theorem"
+        page_number: 73
+        children:
+          - title: "A. Text"
+            page_number: 73
+            children: []
+          - title: "B. Exercises"
+            page_number: 78
+            children: []
+      - title: "11. Localization of Rings"
+        page_number: 81
+        children:
+          - title: "A. Text"
+            page_number: 81
+            children: []
+          - title: "B. Exercises"
+            page_number: 85
+            children: []
+      - title: "12. Localization of Modules"
+        page_number: 87
+        children:
+          - title: "A. Text"
+            page_number: 87
+            children: []
+          - title: "B. Exercises"
+            page_number: 91
+            children: []
+      - title: "13. Support"
+        page_number: 94
+        children:
+          - title: "A. Text"
+            page_number: 94
+            children: []
+          - title: "B. Exercises"
+            page_number: 98
+            children: []
+      - title: "14. Cohen–Seidenberg Theory"
+        page_number: 103
+        children:
+          - title: "A. Text"
+            page_number: 103
+            children: []
+          - title: "B. Exercises"
+            page_number: 106
+            children: []
+      - title: "15. Noether Normalization"
+        page_number: 108
+        children:
+          - title: "A. Text"
+            page_number: 108
+            children: []
+          - title: "B. Exercises"
+            page_number: 113
+            children: []
+          - title: "C. Appendix: Jacobson Rings"
+            page_number: 114
+            children: []
+          - title: "D. Appendix: Exercises"
+            page_number: 116
+            children: []
+      - title: "16. Chain Conditions"
+        page_number: 118
+        children:
+          - title: "A. Text"
+            page_number: 118
+            children: []
+          - title: "B. Exercises"
+            page_number: 122
+            children: []
+          - title: "C. Appendix: Noetherian Spaces"
+            page_number: 124
+            children: []
+          - title: "D. Appendix: Exercises"
+            page_number: 128
+            children: []
+      - title: "17. Associated Primes"
+        page_number: 130
+        children:
+          - title: "A. Text"
+            page_number: 130
+            children: []
+          - title: "B. Exercises"
+            page_number: 136
+            children: []
+      - title: "18. Primary Decomposition"
+        page_number: 138
+        children:
+          - title: "A. Text"
+            page_number: 138
+            children: []
+          - title: "B. Exercises"
+            page_number: 144
+            children: []
+          - title: "C. Appendix: Old-primary Submodules"
+            page_number: 145
+            children: []
+          - title: "D. Appendix: Exercises"
+            page_number: 151
+            children: []
+      - title: "19. Length"
+        page_number: 154
+        children:
+          - title: "A. Text"
+            page_number: 154
+            children: []
+          - title: "B. Exercises"
+            page_number: 158
+            children: []
+      - title: "20. Hilbert Functions"
+        page_number: 160
+        children:
+          - title: "A. Text"
+            page_number: 160
+            children: []
+          - title: "B. Exercises"
+            page_number: 166
+            children: []
+          - title: "C. Appendix: Homogeneity"
+            page_number: 166
+            children: []
+          - title: "D. Appendix: Exercises"
+            page_number: 168
+            children: []
+      - title: "21. Dimension"
+        page_number: 170
+        children:
+          - title: "A. Text"
+            page_number: 170
+            children: []
+          - title: "B. Exercises"
+            page_number: 175
+            children: []
+      - title: "22. Completion"
+        page_number: 179
+        children:
+          - title: "A. Text"
+            page_number: 179
+            children: []
+          - title: "B. Exercises"
+            page_number: 187
+            children: []
+          - title: "C. Appendix: Henselian Rings"
+            page_number: 192
+            children: []
+          - title: "D. Appendix: Exercises"
+            page_number: 200
+            children: []
+      - title: "23. Discrete Valuation Rings"
+        page_number: 202
+        children:
+          - title: "A. Text"
+            page_number: 202
+            children: []
+          - title: "B. Exercises"
+            page_number: 207
+            children: []
+          - title: "C. Appendix: M-sequences"
+            page_number: 207
+            children: []
+          - title: "D. Appendix: Exercises"
+            page_number: 215
+            children: []
+      - title: "24. Dedekind Domains"
+        page_number: 217
+        children:
+          - title: "A. Text"
+            page_number: 217
+            children: []
+          - title: "B. Exercises"
+            page_number: 220
+            children: []
+      - title: "25. Fractional Ideals"
+        page_number: 222
+        children:
+          - title: "A. Text"
+            page_number: 222
+            children: []
+          - title: "B. Exercises"
+            page_number: 226
+            children: []
+      - title: "26. Arbitrary Valuation Rings"
+        page_number: 227
+        children:
+          - title: "A. Text"
+            page_number: 227
+            children: []
+          - title: "B. Exercises"
+            page_number: 231
+            children: []
+
+  - title: "Part II Solutions"
+    page_number: 234
+    children:
+      - title: "1. Rings and Ideals"
+        page_number: 235
+        children: []
+      - title: "2. Prime Ideals"
+        page_number: 243
+        children: []
+      - title: "3. Radicals"
+        page_number: 249
+        children: []
+      - title: "4. Modules"
+        page_number: 256
+        children: []
+      - title: "5. Exact Sequences"
+        page_number: 261
+        children: 
+        - title: "5. Appendix: Fitting Ideals"
+          page_number: 264
+          children: []
+      - title: "6. Direct Limits"
+        page_number: 265
+        children: []
+      - title: "7. Filtered direct limits"
+        page_number: 270
+        children: []
+      - title: "8. Tensor Products"
+        page_number: 273
+        children: []
+      - title: "9. Flatness"
+        page_number: 278
+        children: []
+      - title: "10. Cayley-Hamilton Theorem"
+        page_number: 283
+        children: []
+      - title: "11. Localization of Rings"
+        page_number: 289
+        children: []
+      - title: "12. Localization of Modules"
+        page_number: 293
+        children: []
+      - title: "13. Support"
+        page_number: 299
+        children: []
+      - title: "14. Cohen-Seidenberg Theory"
+        page_number: 314
+        children: []
+
+      - title: "15. Noether Normalization"
+        page_number: 320
+        children: 
+          - title: "15. Appendix: Jacobson Rings"
+            page_number: 325
+            children: []
+
+      - title: "16. Chain Conditions"
+        page_number: 328
+        children: 
+          - title: "16. Appendix: Noetherian Spaces"
+            page_number: 335
+            children: []
+
+      - title: "17. Associated Primes"
+        page_number: 340
+        children: []
+      - title: "18. Primary Decomposition"
+        page_number: 344
+        children: 
+          - title: "18.Appendix: Old-primary Submodules"
+            page_number: 348
+            children: []
+      - title: "19. Length"
+        page_number: 355
+        children: []
+      - title: "20. Hilbert Functions"
+        page_number: 361
+        children: 
+          - title: "20. Appendix: Homogeneity"
+            page_number: 363
+            children: []
+      - title: "21. Dimension"
+        page_number: 366
+        children: []
+      - title: "22. Completion"
+        page_number: 376
+        children: 
+          - title: "22. Appendix: Hensel's Lemma"
+            page_number: 397
+            children: []
+      - title: "23. Discrete Valuation Rings"
+        page_number: 403
+        children: 
+          - title: "23. Appendix: M-sequences"
+            page_number: 407
+            children: []
+      - title: "24. Dedekind Domains"
+        page_number: 415
+        children: []
+      - title: "25. Fractional Ideals"
+        page_number: 418
+        children: []
+      - title: "26. Arbitrary Valuation Rings"
+        page_number: 420
+        children: []
+
+  - title: "References"
+    page_number: 424
+    children: []
+
+  - title: "Disposition of the Exercises in [4]"
+    page_number: 425
+    children: []
+
+  - title: "Use of the Exercises in this Book"
+    page_number: 428
+    children: []
+
+  - title: "Notation"
+    page_number: 435
+    children: []
+
+  - title: "Index"
+    page_number: 437
+    children: []

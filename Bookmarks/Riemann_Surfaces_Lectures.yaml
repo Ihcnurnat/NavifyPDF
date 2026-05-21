@@ -1,0 +1,234 @@
+offset: 0
+contents:
+  - title: "MATH-410 Riemann surfaces — Lecture Notes"
+    page_number: 1
+    children:
+      - title: "Contents of Lecture Notes (updated 13/11/2025)"
+        page_number: 1
+        children: []
+
+      - title: "Riemann surfaces. Introduction"
+        page_number: 2
+        children:
+          - title: "1.1. Basic definitions"
+            page_number: 2
+            children: []
+          - title: "1.2. Examples"
+            page_number: 3
+            children: []
+
+      - title: "2. Maps between Riemann surfaces. Basic properties"
+        page_number: 4
+        children:
+          - title: "2.1. Basic local properties of holomorphic maps"
+            page_number: 4
+            children: []
+          - title: "2.2. Open mapping theorem"
+            page_number: 5
+            children: []
+          - title: "2.3. Local homeomorphisms and coverings"
+            page_number: 5
+            children: []
+          - title: "2.4. Degree of a holomorphic map"
+            page_number: 6
+            children: []
+
+      - title: "3. Constructing Riemann surfaces"
+        page_number: 7
+        children:
+          - title: "3.1. Quotients of Riemann surfaces"
+            page_number: 7
+            children: []
+          - title: "3.2. Algebraic curves as Riemann surfaces"
+            page_number: 10
+            children: []
+          - title: "3.3. Projective curves"
+            page_number: 11
+            children: []
+
+      - title: "4. Topology of Riemann surfaces"
+        page_number: 15
+        children:
+          - title: "4.1. Orientability and orientable manifolds"
+            page_number: 15
+            children: []
+          - title: "4.2. Triangulation of compact Riemann surfaces"
+            page_number: 15
+            children: []
+          - title: "4.3. Planar model of a surface"
+            page_number: 15
+            children: []
+          - title: "4.4. Topological classification of compact surfaces"
+            page_number: 16
+            children: []
+          - title: "4.5. Euler characteristic"
+            page_number: 18
+            children: []
+
+      - title: "5. Riemann-Hurwitz formula"
+        page_number: 20
+        children: []
+
+      - title: "6. Normalization of algebraic curves"
+        page_number: 22
+        children: []
+
+      - title: "7. Homotopy"
+        page_number: 23
+        children:
+          - title: "7.1. Homotopy of Maps. Fundamental group."
+            page_number: 23
+            children: []
+          - title: "7.2. Coverings and homotopy groups"
+            page_number: 25
+            children: []
+
+      - title: "8. Compact Riemann surfaces and complex algebraic curves"
+        page_number: 28
+        children: []
+
+      - title: "9. Homology and cohomology"
+        page_number: 29
+        children:
+          - title: "9.1. Singular homology"
+            page_number: 29
+            children: []
+          - title: "9.2. Intersection pairing"
+            page_number: 30
+            children: []
+
+      - title: "10. Calculus on Riemann surfaces"
+        page_number: 33
+        children:
+          - title: "10.1. Differential forms"
+            page_number: 33
+            children: []
+          - title: "10.2. Integration of differential forms. De Rham cohomology"
+            page_number: 33
+            children: []
+
+      - title: "11. Harmonic and holomorphic differential forms on Riemann surfaces"
+        page_number: 35
+        children:
+          - title: "11.1. Decomposition of 1-forms"
+            page_number: 35
+            children: []
+          - title: "11.2. Harmonic and holomorphic 1-forms"
+            page_number: 35
+            children: []
+
+      - title: "12. Periods of holomorphic differentials. Jacobian"
+        page_number: 37
+        children: []
+
+      - title: "13. Divisor group. Abel map and Abel theorem"
+        page_number: 39
+        children:
+          - title: "13.1. Meromorphic differentials"
+            page_number: 39
+            children: []
+          - title: "13.2. Divisors"
+            page_number: 39
+            children: []
+          - title: "13.3. Abel theorem"
+            page_number: 40
+            children: []
+
+      - title: "14. Proof of Abel theorem"
+        page_number: 41
+        children: []
+      - title: "15. Riemann-Roch theorem"
+        page_number: 45
+        children: []
+      - title: "References"
+        page_number: 46
+        children: []
+        
+      - title: "Matthias Gröbner's Lectures"
+        page_number: 47
+        children: 
+          - title: "1. Holomorphic and harmonic 1-forms on a Riemann surface"
+            page_number: 47
+            children: []
+          - title: "2 Periods of holomorphic 1-forms and the Jacobian"
+            page_number: 51
+            children: []
+
+  - title: "MATH-410 Riemann surfaces — Exercise Sheets"
+    page_number: 54
+    children:
+      - title: "Riemann surfaces 2025 - Exercise sheet 1.pdf"
+        page_number: 54
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 2.pdf"
+        page_number: 55
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 3.pdf"
+        page_number: 56
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 4.pdf"
+        page_number: 58
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 5.pdf"
+        page_number: 59
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 6.pdf"
+        page_number: 60
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 7.pdf"
+        page_number: 61
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 8.pdf"
+        page_number: 63
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 9.pdf"
+        page_number: 65
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 10.pdf"
+        page_number: 66
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 11.pdf"
+        page_number: 67
+        children: []
+      - title: "Riemann surfaces 2025 - Exercise sheet 12.pdf"
+        page_number: 69
+        children: []
+  - title: "MATH-410 Riemann surfaces — Solutions"
+    page_number: 71
+    children:
+      - title: "Riemann surfaces 2025 - Solutions 1.pdf"
+        page_number: 71
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 2.pdf"
+        page_number: 74
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 3.pdf"
+        page_number: 79
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 4.pdf"
+        page_number: 84
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 5.pdf"
+        page_number: 87
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 6.pdf"
+        page_number: 90
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 7_2.pdf"
+        page_number: 93
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 8.pdf"
+        page_number: 98
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 9.pdf"
+        page_number: 105
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 10.pdf"
+        page_number: 108
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 11.pdf"
+        page_number: 110
+        children: []
+      - title: "Riemann surfaces 2025 - Solutions 12.pdf"
+        page_number: 114
+        children: []
