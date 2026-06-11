@@ -1,0 +1,1058 @@
+offset: 16
+contents:
+- title: "Frontmatter"
+  page_number: -15
+  children: []
+- title: "Contents"
+  page_number: -11
+  children: []
+- title: "Preface"
+  page_number: -1
+  children: []
+
+- title: "0 Introduction"
+  page_number: 1
+  children: []
+
+- title: "1 Introducing the Chow ring"
+  page_number: 13
+  children:
+    - title: "1.1 The goal of intersection theory"
+      page_number: 14
+      children: []
+    - title: "1.2 The Chow ring"
+      page_number: 15
+      children:
+        - title: "1.2.1 Cycles"
+          page_number: 15
+          children: []
+        - title: "1.2.2 Rational equivalence and the Chow group"
+          page_number: 16
+          children: []
+        - title: "1.2.3 Transversality and the Chow ring"
+          page_number: 17
+          children: []
+        - title: "1.2.4 The moving lemma"
+          page_number: 19
+          children: []
+    - title: "1.3 Some techniques for computing the Chow ring"
+      page_number: 22
+      children:
+        - title: "1.3.1 The fundamental class"
+          page_number: 22
+          children: []
+        - title: "1.3.2 Rational equivalence via divisors"
+          page_number: 22
+          children: []
+        - title: "1.3.3 Affine space"
+          page_number: 24
+          children: []
+        - title: "1.3.4 Mayer–Vietoris and excision"
+          page_number: 24
+          children: []
+        - title: "1.3.5 Affine stratifications"
+          page_number: 26
+          children: []
+        - title: "1.3.6 Functoriality"
+          page_number: 28
+          children: []
+        - title: "1.3.7 Dimensional transversality and multiplicities"
+          page_number: 31
+          children: []
+        - title: "1.3.8 The multiplicity of a scheme at a point"
+          page_number: 33
+          children: []
+    - title: "1.4 The first Chern class of a line bundle"
+      page_number: 37
+      children:
+        - title: "1.4.1 The canonical class"
+          page_number: 39
+          children: []
+        - title: "1.4.2 The adjunction formula"
+          page_number: 40
+          children: []
+        - title: "1.4.3 Canonical classes of hypersurfaces and complete intersections"
+          page_number: 41
+          children: []
+    - title: "1.5 Exercises"
+      page_number: 42
+      children: []
+
+- title: "2 First examples"
+  page_number: 43
+  children:
+    - title: "2.1 The Chow rings of P^n and some related varieties"
+      page_number: 44
+      children:
+        - title: "2.1.1 Bézout's theorem"
+          page_number: 46
+          children: []
+        - title: "2.1.2 Degrees of Veronese varieties"
+          page_number: 48
+          children: []
+        - title: "2.1.3 Degree of the dual of a hypersurface"
+          page_number: 49
+          children: []
+        - title: "2.1.4 Products of projective spaces"
+          page_number: 51
+          children: []
+        - title: "2.1.5 Degrees of Segre varieties"
+          page_number: 52
+          children: []
+        - title: "2.1.6 The class of the diagonal"
+          page_number: 53
+          children: []
+        - title: "2.1.7 The class of a graph"
+          page_number: 54
+          children: []
+        - title: "2.1.8 Nested pairs of divisors on P^1"
+          page_number: 55
+          children: []
+        - title: "2.1.9 The blow-up of P^n at a point"
+          page_number: 56
+          children: []
+        - title: "2.1.10 Intersection multiplicities via blow-ups"
+          page_number: 61
+          children: []
+    - title: "2.2 Loci of singular plane cubics"
+      page_number: 62
+      children:
+        - title: "2.2.1 Reducible cubics"
+          page_number: 64
+          children: []
+        - title: "2.2.2 Triangles"
+          page_number: 65
+          children: []
+        - title: "2.2.3 Asterisks"
+          page_number: 65
+          children: []
+    - title: "2.3 The circles of Apollonius"
+      page_number: 66
+      children:
+        - title: "2.3.1 What is a circle?"
+          page_number: 66
+          children: []
+        - title: "2.3.2 Circles tangent to a given circle"
+          page_number: 67
+          children: []
+        - title: "2.3.3 Conclusion of the argument"
+          page_number: 68
+          children: []
+    - title: "2.4 Curves on surfaces"
+      page_number: 68
+      children:
+        - title: "2.4.1 The genus formula"
+          page_number: 69
+          children: []
+        - title: "2.4.2 The self-intersection of a curve"
+          page_number: 70
+          children: []
+        - title: "2.4.3 Linked curves in P^3"
+          page_number: 70
+          children: []
+        - title: "2.4.4 The blow-up of a surface"
+          page_number: 72
+          children: []
+        - title: "2.4.5 Canonical class of a blow-up"
+          page_number: 73
+          children: []
+        - title: "2.4.6 The genus formula with singularities"
+          page_number: 74
+          children: []
+    - title: "2.5 Intersections on singular varieties"
+      page_number: 75
+      children: []
+    - title: "2.6 Exercises"
+      page_number: 78
+      children: []
+
+- title: "3 Introduction to Grassmannians and lines in P^3"
+  page_number: 85
+  children:
+    - title: "3.1 Enumerative formulas"
+      page_number: 85
+      children:
+        - title: "3.1.1 What are enumerative problems, and how do we solve them?"
+          page_number: 86
+          children: []
+        - title: "3.1.2 The content of an enumerative formula"
+          page_number: 87
+          children: []
+    - title: "3.2 Introduction to Grassmannians"
+      page_number: 89
+      children:
+        - title: "3.2.1 The Plücker embedding"
+          page_number: 90
+          children: []
+        - title: "3.2.2 Covering by affine spaces; local coordinates"
+          page_number: 92
+          children: []
+        - title: "3.2.3 Universal sub and quotient bundles"
+          page_number: 95
+          children: []
+        - title: "3.2.4 The tangent bundle of the Grassmannian"
+          page_number: 96
+          children: []
+        - title: "3.2.5 The differential of a morphism to the Grassmannian"
+          page_number: 99
+          children: []
+        - title: "3.2.6 Tangent spaces via the universal property"
+          page_number: 100
+          children: []
+    - title: "3.3 The Chow ring of G(1,3)"
+      page_number: 102
+      children:
+        - title: "3.3.1 Schubert cycles in G(1,3)"
+          page_number: 102
+          children: []
+        - title: "3.3.2 Ring structure"
+          page_number: 105
+          children: []
+    - title: "3.4 Lines and curves in P^3"
+      page_number: 110
+      children:
+        - title: "3.4.1 How many lines meet four general lines?"
+          page_number: 110
+          children: []
+        - title: "3.4.2 Lines meeting a curve of degree d"
+          page_number: 111
+          children: []
+        - title: "3.4.3 Chords to a space curve"
+          page_number: 113
+          children: []
+    - title: "3.5 Specialization"
+      page_number: 115
+      children:
+        - title: "3.5.1 Schubert calculus by static specialization"
+          page_number: 115
+          children: []
+        - title: "3.5.2 Dynamic projection"
+          page_number: 117
+          children: []
+        - title: "3.5.3 Lines meeting a curve by specialization"
+          page_number: 120
+          children: []
+        - title: "3.5.4 Chords via specialization: multiplicity problems"
+          page_number: 121
+          children: []
+        - title: "3.5.5 Common chords to twisted cubics via specialization"
+          page_number: 122
+          children: []
+    - title: "3.6 Lines and surfaces in P^3"
+      page_number: 122
+      children:
+        - title: "3.6.1 Lines lying on a quadric"
+          page_number: 122
+          children: []
+        - title: "3.6.2 Tangent lines to a surface"
+          page_number: 123
+          children: []
+    - title: "3.7 Exercises"
+      page_number: 125
+      children: []
+
+- title: "4 Grassmannians in general"
+  page_number: 131
+  children:
+    - title: "4.1 Schubert cells and Schubert cycles"
+      page_number: 132
+      children:
+        - title: "4.1.1 Schubert classes and Chern classes"
+          page_number: 134
+          children: []
+        - title: "4.1.2 The affine stratification by Schubert cells"
+          page_number: 135
+          children: []
+        - title: "4.1.3 Equations of the Schubert cycles"
+          page_number: 138
+          children: []
+    - title: "4.2 Intersection products"
+      page_number: 139
+      children:
+        - title: "4.2.1 Transverse flags"
+          page_number: 139
+          children: []
+        - title: "4.2.2 Intersections in complementary dimension"
+          page_number: 141
+          children: []
+        - title: "4.2.3 Varieties swept out by linear spaces"
+          page_number: 144
+          children: []
+        - title: "4.2.4 Pieri's formula"
+          page_number: 145
+          children: []
+    - title: "4.3 Grassmannians of lines"
+      page_number: 147
+      children: []
+    - title: "4.4 Dynamic specialization"
+      page_number: 150
+      children: []
+    - title: "4.5 Young diagrams"
+      page_number: 152
+      children:
+        - title: "4.5.1 Pieri's formula for the other special Schubert classes"
+          page_number: 154
+          children: []
+    - title: "4.6 Linear spaces on quadrics"
+      page_number: 155
+      children: []
+    - title: "4.7 Giambelli's formula"
+      page_number: 157
+      children: []
+    - title: "4.8 Generalizations"
+      page_number: 159
+      children:
+        - title: "4.8.1 Flag manifolds"
+          page_number: 159
+          children: []
+        - title: "4.8.2 Lagrangian Grassmannians and beyond"
+          page_number: 160
+          children: []
+    - title: "4.9 Exercises"
+      page_number: 161
+      children: []
+
+- title: "5 Chern classes"
+  page_number: 165
+  children:
+    - title: "5.1 Introduction: Chern classes and the lines on a cubic surface"
+      page_number: 165
+      children: []
+    - title: "5.2 Characterizing Chern classes"
+      page_number: 167
+      children: []
+    - title: "5.3 Constructing Chern classes"
+      page_number: 170
+      children: []
+    - title: "5.4 The splitting principle"
+      page_number: 172
+      children: []
+    - title: "5.5 Using Whitney's formula with the splitting principle"
+      page_number: 173
+      children:
+        - title: "5.5.1 Tensor products with line bundles"
+          page_number: 174
+          children: []
+        - title: "5.5.2 Tensor product of two bundles"
+          page_number: 176
+          children: []
+    - title: "5.6 Tautological bundles"
+      page_number: 177
+      children:
+        - title: "5.6.1 Projective spaces"
+          page_number: 177
+          children: []
+        - title: "5.6.2 Grassmannians"
+          page_number: 178
+          children: []
+    - title: "5.7 Chern classes of varieties"
+      page_number: 179
+      children:
+        - title: "5.7.1 Tangent bundles of projective spaces"
+          page_number: 179
+          children: []
+        - title: "5.7.2 Tangent bundles to hypersurfaces"
+          page_number: 179
+          children: []
+        - title: "5.7.3 The topological Euler characteristic"
+          page_number: 180
+          children: []
+        - title: "5.7.4 First Chern class of the Grassmannian"
+          page_number: 183
+          children: []
+    - title: "5.8 Generators and relations for A(G(k,n))"
+      page_number: 183
+      children: []
+    - title: "5.9 Steps in the proofs of Theorem 5.3"
+      page_number: 187
+      children:
+        - title: "5.9.1 Whitney's formula for globally generated bundles"
+          page_number: 187
+          children: []
+    - title: "5.10 Exercises"
+      page_number: 191
+      children: []
+
+- title: "6 Lines on hypersurfaces"
+  page_number: 193
+  children:
+    - title: "6.1 What to expect"
+      page_number: 194
+      children:
+        - title: "6.1.1 Definition of the Fano scheme"
+          page_number: 196
+          children: []
+    - title: "6.2 Fano schemes and Chern classes"
+      page_number: 198
+      children:
+        - title: "6.2.1 Counting lines on cubics"
+          page_number: 199
+          children: []
+    - title: "6.3 Definition and existence of Hilbert schemes"
+      page_number: 201
+      children:
+        - title: "6.3.1 A universal property of the Grassmannian"
+          page_number: 201
+          children: []
+        - title: "6.3.2 A universal property of the Fano scheme"
+          page_number: 203
+          children: []
+        - title: "6.3.3 The Hilbert scheme and its universal property"
+          page_number: 203
+          children: []
+        - title: "6.3.4 Sketch of the construction of the Hilbert scheme"
+          page_number: 205
+          children: []
+    - title: "6.4 Tangent spaces to Fano and Hilbert schemes"
+      page_number: 208
+      children:
+        - title: "6.4.1 Normal bundles and the smoothness of the Fano scheme"
+          page_number: 208
+          children: []
+        - title: "6.4.2 First-order deformations as tangents to the Hilbert scheme"
+          page_number: 212
+          children: []
+        - title: "6.4.3 Normal bundles of k-planes on hypersurfaces"
+          page_number: 219
+          children: []
+        - title: "6.4.4 The case of lines"
+          page_number: 223
+          children: []
+    - title: "6.5 Lines on quintic threefolds and beyond"
+      page_number: 227
+      children: []
+    - title: "6.6 The universal Fano scheme and the geometry of families of lines"
+      page_number: 229
+      children:
+        - title: "6.6.1 Lines on the quartic surfaces in a pencil"
+          page_number: 233
+          children: []
+    - title: "6.7 Lines on a cubic with a double point"
+      page_number: 234
+      children: []
+    - title: "6.8 The Debarre–de Jong Conjecture"
+      page_number: 236
+      children:
+        - title: "6.8.1 Further open problems"
+          page_number: 238
+          children: []
+    - title: "6.9 Exercises"
+      page_number: 240
+      children: []
+
+- title: "7 Singular elements of linear series"
+  page_number: 244
+  children:
+    - title: "7.1 Singular hypersurfaces and the universal singularity"
+      page_number: 245
+      children: []
+    - title: "7.2 Bundles of principal parts"
+      page_number: 247
+      children: []
+    - title: "7.3 Singular elements of a pencil"
+      page_number: 251
+      children:
+        - title: "7.3.1 From pencils to degeneracy loci"
+          page_number: 251
+          children: []
+        - title: "7.3.2 The Chern class of a bundle of principal parts"
+          page_number: 252
+          children: []
+        - title: "7.3.3 Triple points of plane curves"
+          page_number: 256
+          children: []
+        - title: "7.3.4 Cones"
+          page_number: 257
+          children: []
+    - title: "7.4 Singular elements of linear series in general"
+      page_number: 258
+      children:
+        - title: "7.4.1 Number of singular elements of a pencil"
+          page_number: 259
+          children: []
+        - title: "7.4.2 Pencils of curves on a surface"
+          page_number: 260
+          children: []
+        - title: "7.4.3 The second fundamental form"
+          page_number: 262
+          children: []
+    - title: "7.5 Inflection points of curves in P^r"
+      page_number: 265
+      children:
+        - title: "7.5.1 Vanishing sequences and osculating planes"
+          page_number: 266
+          children: []
+        - title: "7.5.2 Total inflection: the Plücker formula"
+          page_number: 268
+          children: []
+        - title: "7.5.3 The situation in higher dimension"
+          page_number: 272
+          children: []
+    - title: "7.6 Nets of plane curves"
+      page_number: 273
+      children:
+        - title: "7.6.1 Class of the universal singular point"
+          page_number: 273
+          children: []
+        - title: "7.6.2 The discriminant of a net of plane curves"
+          page_number: 274
+          children: []
+    - title: "7.7 The topological Hurwitz formula"
+      page_number: 277
+      children:
+        - title: "7.7.1 Pencils of curves on a surface, revisited"
+          page_number: 279
+          children: []
+        - title: "7.7.2 Multiplicities of the discriminant hypersurface"
+          page_number: 280
+          children: []
+        - title: "7.7.3 Tangent cones of the discriminant hypersurface"
+          page_number: 282
+          children: []
+    - title: "7.8 Exercises"
+      page_number: 285
+      children: []
+
+- title: "8 Compactifying parameter spaces"
+  page_number: 289
+  children:
+    - title: "8.1 Approaches to the five conic problem"
+      page_number: 290
+      children: []
+    - title: "8.2 Complete conics"
+      page_number: 293
+      children:
+        - title: "8.2.1 Informal description"
+          page_number: 293
+          children: []
+        - title: "8.2.2 Rigorous description"
+          page_number: 296
+          children: []
+        - title: "8.2.3 Solution to the five conic problem"
+          page_number: 302
+          children: []
+        - title: "8.2.4 Chow ring of the space of complete conics"
+          page_number: 306
+          children: []
+    - title: "8.3 Complete quadrics"
+      page_number: 309
+      children: []
+    - title: "8.4 Parameter spaces of curves"
+      page_number: 310
+      children:
+        - title: "8.4.1 Hilbert schemes"
+          page_number: 310
+          children: []
+        - title: "8.4.2 Report card for the Hilbert scheme"
+          page_number: 311
+          children: []
+        - title: "8.4.3 The Kontsevich space"
+          page_number: 312
+          children: []
+        - title: "8.4.4 Report card for the Kontsevich space"
+          page_number: 316
+          children: []
+    - title: "8.5 How the Kontsevich space is used: rational plane curves"
+      page_number: 317
+      children: []
+    - title: "8.6 Exercises"
+      page_number: 321
+      children: []
+
+- title: "9 Projective bundles and their Chow rings"
+  page_number: 323
+  children:
+    - title: "9.1 Projective bundles and the tautological divisor class"
+      page_number: 323
+      children:
+        - title: "9.1.1 Example: rational normal scrolls"
+          page_number: 324
+          children: []
+    - title: "9.2 Maps to a projective bundle"
+      page_number: 327
+      children: []
+    - title: "9.3 Chow ring of a projective bundle"
+      page_number: 331
+      children:
+        - title: "9.3.1 The universal k-plane over G(k,n)"
+          page_number: 335
+          children: []
+        - title: "9.3.2 The blow-up of P^n along a linear space"
+          page_number: 337
+          children: []
+        - title: "9.3.3 Nested pairs of divisors on P^1 revisited"
+          page_number: 339
+          children: []
+    - title: "9.4 Projectivization of a subbundle"
+      page_number: 340
+      children:
+        - title: "9.4.1 Ruled surfaces"
+          page_number: 341
+          children: []
+        - title: "9.4.2 Self-intersection of the zero section"
+          page_number: 343
+          children: []
+    - title: "9.5 Brauer–Severi varieties"
+      page_number: 344
+      children: []
+    - title: "9.6 Chow ring of a Grassmannian bundle"
+      page_number: 346
+      children: []
+    - title: "9.7 Conics in P^3 meeting eight lines"
+      page_number: 347
+      children:
+        - title: "9.7.1 The parameter space as projective bundle"
+          page_number: 348
+          children: []
+        - title: "9.7.2 The class δ of the cycle of conics meeting a line"
+          page_number: 349
+          children: []
+        - title: "9.7.3 The degree of δ^8"
+          page_number: 350
+          children: []
+        - title: "9.7.4 The parameter space as Hilbert scheme"
+          page_number: 350
+          children: []
+        - title: "9.7.5 Tangent spaces to incidence cycles"
+          page_number: 352
+          children: []
+        - title: "9.7.6 Proof of transversality"
+          page_number: 354
+          children: []
+    - title: "9.8 Exercises"
+      page_number: 355
+      children: []
+
+- title: "10 Segre classes and varieties of linear spaces"
+  page_number: 362
+  children:
+    - title: "10.1 Segre classes"
+      page_number: 362
+      children: []
+    - title: "10.2 Varieties swept out by linear spaces"
+      page_number: 366
+      children: []
+    - title: "10.3 Secant varieties"
+      page_number: 367
+      children:
+        - title: "10.3.1 Symmetric powers"
+          page_number: 367
+          children: []
+        - title: "10.3.2 Secant varieties in general"
+          page_number: 369
+          children: []
+    - title: "10.4 Secant varieties of rational normal curves"
+      page_number: 373
+      children:
+        - title: "10.4.1 Secants to rational normal curves"
+          page_number: 373
+          children: []
+        - title: "10.4.2 Degrees of the secant varieties"
+          page_number: 375
+          children: []
+        - title: "10.4.3 Expression of a form as a sum of powers"
+          page_number: 376
+          children: []
+    - title: "10.5 Special secant planes"
+      page_number: 377
+      children:
+        - title: "10.5.1 The class of the locus of secant planes"
+          page_number: 378
+          children: []
+        - title: "10.5.2 Secants to curves of positive genus"
+          page_number: 380
+          children: []
+    - title: "10.6 Dual varieties and conormal varieties"
+      page_number: 380
+      children:
+        - title: "10.6.1 The universal hyperplane as projectivized cotangent bundle"
+          page_number: 382
+          children: []
+    - title: "10.7 Exercises"
+      page_number: 385
+      children: []
+
+- title: "11 Contact problems"
+  page_number: 389
+  children:
+    - title: "11.1 Lines meeting a surface to high order"
+      page_number: 390
+      children:
+        - title: "11.1.1 Bundles of relative principal parts"
+          page_number: 391
+          children: []
+        - title: "11.1.2 Relative tangent bundles of projective bundles"
+          page_number: 393
+          children: []
+        - title: "11.1.3 Chern classes of contact bundles"
+          page_number: 394
+          children: []
+    - title: "11.2 The case of negative expected dimension"
+      page_number: 396
+      children:
+        - title: "11.2.1 Lines on smooth surfaces in P^3"
+          page_number: 397
+          children: []
+        - title: "11.2.2 The flecnodal locus"
+          page_number: 400
+          children: []
+    - title: "11.3 Flexes via defining equations"
+      page_number: 401
+      children:
+        - title: "11.3.1 Hyperflexes"
+          page_number: 403
+          children: []
+        - title: "11.3.2 Flexes on families of curves"
+          page_number: 405
+          children: []
+        - title: "11.3.3 Geometry of the curve of flex lines"
+          page_number: 408
+          children: []
+    - title: "11.4 Cusps of plane curves"
+      page_number: 409
+      children:
+        - title: "11.4.1 Plane curve singularities"
+          page_number: 410
+          children: []
+        - title: "11.4.2 Characterizing cusps"
+          page_number: 413
+          children: []
+        - title: "11.4.3 Solution to the enumerative problem"
+          page_number: 414
+          children: []
+        - title: "11.4.4 Another approach to the cusp problem"
+          page_number: 417
+          children: []
+    - title: "11.5 Exercises"
+      page_number: 420
+      children: []
+
+- title: "12 Porteous' formula"
+  page_number: 426
+  children:
+    - title: "12.1 Degeneracy loci"
+      page_number: 426
+      children: []
+    - title: "12.2 Porteous' formula for M_0(φ)"
+      page_number: 429
+      children: []
+    - title: "12.3 Proof of Porteous' formula in general"
+      page_number: 430
+      children:
+        - title: "12.3.1 Reduction to a generic case"
+          page_number: 430
+          children: []
+        - title: "12.3.2 Relation to the case k=0"
+          page_number: 431
+          children: []
+        - title: "12.3.3 Pushforward from the Grassmannian bundle"
+          page_number: 432
+          children: []
+    - title: "12.4 Geometric applications"
+      page_number: 433
+      children:
+        - title: "12.4.1 Degrees of determinantal varieties"
+          page_number: 433
+          children: []
+        - title: "12.4.2 Pinch points of surfaces"
+          page_number: 436
+          children: []
+        - title: "12.4.3 Pinch points and the tangential variety of S"
+          page_number: 439
+          children: []
+        - title: "12.4.4 Quadrisecants to rational curves"
+          page_number: 440
+          children: []
+    - title: "12.5 Exercises"
+      page_number: 442
+      children: []
+
+- title: "13 Excess intersections and the Chow ring of a blow-up"
+  page_number: 445
+  children:
+    - title: "13.1 First examples"
+      page_number: 447
+      children:
+        - title: "13.1.1 The intersection of a divisor and a subvariety"
+          page_number: 447
+          children: []
+        - title: "13.1.2 Three surfaces in P^3 containing a curve"
+          page_number: 449
+          children: []
+    - title: "13.2 Segre classes of subvarieties"
+      page_number: 453
+      children: []
+    - title: "13.3 The excess intersection formula"
+      page_number: 454
+      children:
+        - title: "13.3.1 Heuristic argument for the excess intersection formula"
+          page_number: 456
+          children: []
+        - title: "13.3.2 Connected components versus irreducible components"
+          page_number: 458
+          children: []
+        - title: "13.3.3 Two surfaces in P^4 containing a curve"
+          page_number: 459
+          children: []
+        - title: "13.3.4 Quadrics containing a linear space"
+          page_number: 460
+          children: []
+        - title: "13.3.5 The five conic problem"
+          page_number: 462
+          children: []
+        - title: "13.3.6 Intersections of hypersurfaces in general: Vogel's approach"
+          page_number: 464
+          children: []
+    - title: "13.4 Intersections in a subvariety"
+      page_number: 465
+      children:
+        - title: "13.4.1 Specialization to the normal cone"
+          page_number: 467
+          children: []
+        - title: "13.4.2 Proof of the key formula"
+          page_number: 468
+          children: []
+    - title: "13.5 Pullbacks to a subvariety"
+      page_number: 469
+      children:
+        - title: "13.5.1 The degree of a generically finite morphism"
+          page_number: 470
+          children: []
+    - title: "13.6 The Chow ring of a blow-up"
+      page_number: 471
+      children:
+        - title: "13.6.1 The normal bundle of the exceptional divisor"
+          page_number: 472
+          children: []
+        - title: "13.6.2 Generators of the Chow ring"
+          page_number: 473
+          children: []
+        - title: "13.6.3 Example: the blow-up of P^3 along a curve"
+          page_number: 473
+          children: []
+        - title: "13.6.4 Relations on the Chow ring of a blow-up"
+          page_number: 476
+          children: []
+    - title: "13.7 Exercises"
+      page_number: 477
+      children: []
+
+- title: "14 The Grothendieck Riemann–Roch theorem"
+  page_number: 481
+  children:
+    - title: "14.1 The Riemann–Roch formula for curves and surfaces"
+      page_number: 481
+      children:
+        - title: "14.1.1 Curves"
+          page_number: 481
+          children: []
+        - title: "14.1.2 Surfaces"
+          page_number: 483
+          children: []
+    - title: "14.2 Arbitrary dimension"
+      page_number: 484
+      children:
+        - title: "14.2.1 The Chern character"
+          page_number: 484
+          children: []
+        - title: "14.2.2 The Todd class"
+          page_number: 487
+          children: []
+        - title: "14.2.3 Hirzebruch Riemann–Roch"
+          page_number: 488
+          children: []
+    - title: "14.3 Families of bundles"
+      page_number: 489
+      children:
+        - title: "14.3.1 Grothendieck Riemann–Roch"
+          page_number: 489
+          children: []
+        - title: "14.3.2 Example: Chern classes of Sym^3 S on G(1,3)"
+          page_number: 490
+          children: []
+    - title: "14.4 Application: jumping lines"
+      page_number: 493
+      children:
+        - title: "14.4.1 Loci of bundles on P^1 with given splitting type"
+          page_number: 494
+          children: []
+        - title: "14.4.2 Jumping lines of bundles of rank 2 on P^2"
+          page_number: 497
+          children: []
+        - title: "14.4.3 Examples"
+          page_number: 501
+          children: []
+    - title: "14.5 Application: invariants of families of curves"
+      page_number: 502
+      children:
+        - title: "14.5.1 Example: pencils of quartics in the plane"
+          page_number: 504
+          children: []
+        - title: "14.5.2 Proof of the Mumford relation"
+          page_number: 506
+          children: []
+    - title: "14.6 Exercises"
+      page_number: 507
+      children: []
+
+- title: "Appendix A The moving lemma"
+  page_number: 511
+  children:
+    - title: "A.1 Generic transversality to a cycle"
+      page_number: 512
+      children: []
+    - title: "A.2 Generic transversality to a morphism"
+      page_number: 518
+      children: []
+
+- title: "Appendix B Direct images, cohomology and base change"
+  page_number: 520
+  children:
+    - title: "B.1 Can you define a bundle by its fibers?"
+      page_number: 520
+      children: []
+    - title: "B.2 Direct images"
+      page_number: 523
+      children: []
+    - title: "B.3 Higher direct images"
+      page_number: 528
+      children: []
+    - title: "B.4 The direct image complex"
+      page_number: 533
+      children: []
+    - title: "B.5 Proofs of the theorems on cohomology and base change"
+      page_number: 535
+      children: []
+    - title: "B.6 Exercises"
+      page_number: 540
+      children: []
+
+- title: "Appendix C Topology of algebraic varieties"
+  page_number: 543
+  children:
+    - title: "C.1 GAGA theorems"
+      page_number: 543
+      children: []
+    - title: "C.2 Fundamental classes and Hodge theory"
+      page_number: 544
+      children:
+        - title: "C.2.1 Fundamental classes"
+          page_number: 544
+          children: []
+        - title: "C.2.2 The Hodge decomposition"
+          page_number: 546
+          children: []
+        - title: "C.2.3 The Hodge diamond"
+          page_number: 548
+          children: []
+        - title: "C.2.4 The Hodge conjecture"
+          page_number: 549
+          children: []
+    - title: "C.3 Comparison of rational equivalence with other cycle theories"
+      page_number: 550
+      children:
+        - title: "C.3.1 Algebraic equivalence"
+          page_number: 551
+          children: []
+        - title: "C.3.2 Algebraic cycles modulo homological equivalence"
+          page_number: 552
+          children: []
+        - title: "C.3.3 Numerical equivalence"
+          page_number: 552
+          children: []
+        - title: "C.3.4 Comparing the theories"
+          page_number: 553
+          children: []
+    - title: "C.4 The Lefschetz hyperplane theorem"
+      page_number: 553
+      children:
+        - title: "C.4.1 Applications to hypersurfaces and complete intersections"
+          page_number: 554
+          children: []
+        - title: "C.4.2 Extensions and generalizations"
+          page_number: 557
+          children: []
+    - title: "C.5 The hard Lefschetz theorem and Hodge–Riemann bilinear relations"
+      page_number: 558
+      children: []
+    - title: "C.6 Chern classes in topology and differential geometry"
+      page_number: 559
+      children:
+        - title: "C.6.1 Chern classes and obstructions"
+          page_number: 560
+          children: []
+        - title: "C.6.2 Chern classes and curvature"
+          page_number: 561
+          children: []
+
+- title: "Appendix D Maps from curves to projective space"
+  page_number: 564
+  children:
+    - title: "D.1 What maps to projective space do curves have?"
+      page_number: 565
+      children:
+        - title: "D.1.1 The Riemann–Roch theorem"
+          page_number: 567
+          children: []
+        - title: "D.1.2 Clifford's theorem"
+          page_number: 569
+          children: []
+        - title: "D.1.3 Castelnuovo's theorem"
+          page_number: 570
+          children: []
+    - title: "D.2 Families of divisors"
+      page_number: 571
+      children:
+        - title: "D.2.1 The Jacobian"
+          page_number: 571
+          children: []
+        - title: "D.2.2 Abel's theorem"
+          page_number: 572
+          children: []
+        - title: "D.2.3 Moduli spaces of divisors and line bundles"
+          page_number: 575
+          children: []
+    - title: "D.3 The Brill–Noether theorem"
+      page_number: 576
+      children:
+        - title: "D.3.1 How to guess the Brill–Noether theorem and prove existence"
+          page_number: 578
+          children: []
+        - title: "D.3.2 How the other half is proven"
+          page_number: 579
+          children: []
+    - title: "D.4 W^r_d as a degeneracy locus"
+      page_number: 580
+      children:
+        - title: "D.4.1 The universal line bundle"
+          page_number: 580
+          children: []
+        - title: "D.4.2 The evaluation map"
+          page_number: 582
+          children: []
+    - title: "D.5 Natural classes in the cohomology ring of the Jacobian"
+      page_number: 583
+      children:
+        - title: "D.5.1 Poincaré's formula"
+          page_number: 585
+          children: []
+        - title: "D.5.2 Symmetric powers as projective bundles"
+          page_number: 587
+          children: []
+        - title: "D.5.3 Chern classes from the symmetric power"
+          page_number: 589
+          children: []
+        - title: "D.5.4 The class of W^r_d"
+          page_number: 590
+          children: []
+    - title: "D.6 Exercises"
+      page_number: 592
+      children: []
+
+- title: "References"
+  page_number: 594
+  children: []
+
+- title: "Index"
+  page_number: 602
+  children: []
