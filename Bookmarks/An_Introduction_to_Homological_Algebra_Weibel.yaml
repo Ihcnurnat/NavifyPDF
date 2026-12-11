@@ -1,0 +1,311 @@
+offset: 0
+contents:
+  - title: "An Introduction to Homological Algebra"
+    page_number: 1
+    children:
+      - title: "Contents"
+        page_number: 7
+        children: []
+      - title: "Introduction"
+        page_number: 11
+        children: []
+      - title: "1 Chain Complexes"
+        page_number: 15
+        children:
+          - title: "1.1 Complexes of R-Modules"
+            page_number: 15
+            children: []
+          - title: "1.2 Operations on Chain Complexes"
+            page_number: 19
+            children: []
+          - title: "1.3 Long Exact Sequences"
+            page_number: 24
+            children: []
+          - title: "1.4 Chain Homotopies"
+            page_number: 29
+            children: []
+          - title: "1.5 Mapping Cones and Cylinders"
+            page_number: 32
+            children: []
+          - title: "1.6 More on Abelian Categories"
+            page_number: 39
+            children: []
+      - title: "2 Derived Functors"
+        page_number: 44
+        children:
+          - title: "2.1 δ-Functors"
+            page_number: 44
+            children: []
+          - title: "2.2 Projective Resolutions"
+            page_number: 47
+            children: []
+          - title: "2.3 Injective Resolutions"
+            page_number: 52
+            children: []
+          - title: "2.4 Left Derived Functors"
+            page_number: 57
+            children: []
+          - title: "2.5 Right Derived Functors"
+            page_number: 63
+            children: []
+          - title: "2.6 Adjoint Functors and Left/Right Exactness"
+            page_number: 65
+            children: []
+          - title: "2.7 Balancing Tor and Ext"
+            page_number: 72
+            children: []
+      - title: "3 Tor and Ext"
+        page_number: 80
+        children:
+          - title: "3.1 Tor for Abelian Groups"
+            page_number: 80
+            children: []
+          - title: "3.2 Tor and Flatness"
+            page_number: 82
+            children: []
+          - title: "3.3 Ext for Nice Rings"
+            page_number: 87
+            children: []
+          - title: "3.4 Ext and Extensions"
+            page_number: 90
+            children: []
+          - title: "3.5 Derived Functors of the Inverse Limit"
+            page_number: 94
+            children: []
+          - title: "3.6 Universal Coefficient Theorems"
+            page_number: 101
+            children: []
+      - title: "4 Homological Dimension"
+        page_number: 105
+        children:
+          - title: "4.1 Dimensions"
+            page_number: 105
+            children: []
+          - title: "4.2 Rings of Small Dimension"
+            page_number: 109
+            children: []
+          - title: "4.3 Change of Rings Theorems"
+            page_number: 113
+            children: []
+          - title: "4.4 Local Rings"
+            page_number: 118
+            children: []
+          - title: "4.5 Koszul Complexes"
+            page_number: 125
+            children: []
+          - title: "4.6 Local Cohomology"
+            page_number: 129
+            children: []
+      - title: "5 Spectral Sequences"
+        page_number: 134
+        children:
+          - title: "5.1 Introduction"
+            page_number: 134
+            children: []
+          - title: "5.2 Terminology"
+            page_number: 136
+            children: []
+          - title: "5.3 The Leray-Serre Spectral Sequence"
+            page_number: 141
+            children: []
+          - title: "5.4 Spectral Sequence of a Filtration"
+            page_number: 145
+            children: []
+          - title: "5.5 Convergence"
+            page_number: 149
+            children: []
+          - title: "5.6 Spectral Sequences of a Double Complex"
+            page_number: 155
+            children: []
+          - title: "5.7 Hyperhomology"
+            page_number: 159
+            children: []
+          - title: "5.8 Grothendieck Spectral Sequences"
+            page_number: 164
+            children: []
+          - title: "5.9 Exact Couples"
+            page_number: 167
+            children: []
+      - title: "6 Group Homology and Cohomology"
+        page_number: 174
+        children:
+          - title: "6.1 Definitions and First Properties"
+            page_number: 174
+            children: []
+          - title: "6.2 Cyclic and Free Groups"
+            page_number: 181
+            children: []
+          - title: "6.3 Shapiro's Lemma"
+            page_number: 185
+            children: []
+          - title: "6.4 Crossed Homomorphisms and H¹"
+            page_number: 188
+            children: []
+          - title: "6.5 The Bar Resolution"
+            page_number: 191
+            children: []
+          - title: "6.6 Factor Sets and H²"
+            page_number: 196
+            children: []
+          - title: "6.7 Restriction, Corestriction, Inflation, and Transfer"
+            page_number: 203
+            children: []
+          - title: "6.8 The Spectral Sequence"
+            page_number: 209
+            children: []
+          - title: "6.9 Universal Central Extensions"
+            page_number: 212
+            children: []
+          - title: "6.10 Covering Spaces in Topology"
+            page_number: 217
+            children: []
+          - title: "6.11 Galois Cohomology and Profinite Groups"
+            page_number: 220
+            children: []
+      - title: "7 Lie Algebra Homology and Cohomology"
+        page_number: 230
+        children:
+          - title: "7.1 Lie Algebras"
+            page_number: 230
+            children: []
+          - title: "7.2 g-Modules"
+            page_number: 233
+            children: []
+          - title: "7.3 Universal Enveloping Algebras"
+            page_number: 237
+            children: []
+          - title: "7.4 H¹ and H₁"
+            page_number: 242
+            children: []
+          - title: "7.5 The Hochschild-Serre Spectral Sequence"
+            page_number: 246
+            children: []
+          - title: "7.6 H² and Extensions"
+            page_number: 248
+            children: []
+          - title: "7.7 The Chevalley-Eilenberg Complex"
+            page_number: 252
+            children: []
+          - title: "7.8 Semisimple Lie Algebras"
+            page_number: 256
+            children: []
+          - title: "7.9 Universal Central Extensions"
+            page_number: 262
+            children: []
+      - title: "8 Simplicial Methods in Homological Algebra"
+        page_number: 268
+        children:
+          - title: "8.1 Simplicial Objects"
+            page_number: 268
+            children: []
+          - title: "8.2 Operations on Simplicial Objects"
+            page_number: 273
+            children: []
+          - title: "8.3 Simplicial Homotopy Groups"
+            page_number: 277
+            children: []
+          - title: "8.4 The Dold-Kan Correspondence"
+            page_number: 284
+            children: []
+          - title: "8.5 The Eilenberg-Zilber Theorem"
+            page_number: 289
+            children: []
+          - title: "8.6 Canonical Resolutions"
+            page_number: 292
+            children: []
+          - title: "8.7 Cotriple Homology"
+            page_number: 300
+            children: []
+          - title: "8.8 André-Quillen Homology and Cohomology"
+            page_number: 308
+            children: []
+      - title: "9 Hochschild and Cyclic Homology"
+        page_number: 314
+        children:
+          - title: "9.1 Hochschild Homology and Cohomology of Algebras"
+            page_number: 314
+            children: []
+          - title: "9.2 Derivations, Differentials, and Separable Algebras"
+            page_number: 320
+            children: []
+          - title: "9.3 H², Extensions, and Smooth Algebras"
+            page_number: 325
+            children: []
+          - title: "9.4 Hochschild Products"
+            page_number: 333
+            children: []
+          - title: "9.5 Morita Invariance"
+            page_number: 340
+            children: []
+          - title: "9.6 Cyclic Homology"
+            page_number: 344
+            children: []
+          - title: "9.7 Group Rings"
+            page_number: 352
+            children: []
+          - title: "9.8 Mixed Complexes"
+            page_number: 358
+            children: []
+          - title: "9.9 Graded Algebras"
+            page_number: 368
+            children: []
+          - title: "9.10 Lie Algebras of Matrices"
+            page_number: 376
+            children: []
+      - title: "10 The Derived Category"
+        page_number: 383
+        children:
+          - title: "10.1 The Category K(A)"
+            page_number: 383
+            children: []
+          - title: "10.2 Triangulated Categories"
+            page_number: 387
+            children: []
+          - title: "10.3 Localization and the Calculus of Fractions"
+            page_number: 393
+            children: []
+          - title: "10.4 The Derived Category"
+            page_number: 399
+            children: []
+          - title: "10.5 Derived Functors"
+            page_number: 404
+            children: []
+          - title: "10.6 The Total Tensor Product"
+            page_number: 408
+            children: []
+          - title: "10.7 Ext and RHom"
+            page_number: 412
+            children: []
+          - title: "10.8 Replacing Spectral Sequences"
+            page_number: 416
+            children: []
+          - title: "10.9 The Topological Derived Category"
+            page_number: 421
+            children: []
+      - title: "A Category Theory Language"
+        page_number: 431
+        children:
+          - title: "A.1 Categories"
+            page_number: 431
+            children: []
+          - title: "A.2 Functors"
+            page_number: 435
+            children: []
+          - title: "A.3 Natural Transformations"
+            page_number: 437
+            children: []
+          - title: "A.4 Abelian Categories"
+            page_number: 438
+            children: []
+          - title: "A.5 Limits and Colimits"
+            page_number: 441
+            children: []
+          - title: "A.6 Adjoint Functors"
+            page_number: 443
+            children: []
+      - title: "References"
+        page_number: 446
+        children: []
+      - title: "Index"
+        page_number: 449
+        children: []

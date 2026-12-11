@@ -91,3 +91,7 @@ In your YAML structure, empty `children` arrays can be omitted because:
    - title: "Example 2.3."     # Works with explicit empty children
      page_number: 5
      children: []
+
+
+## Prompts
+
